@@ -5,6 +5,7 @@ Compile ESP32/ESP8266 PlatformIO projects on Android. No root, no desktop.
 ![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Platform](https://img.shields.io/badge/platform-Android%20%2F%20Termux-green.svg)
 ![ESP32](https://img.shields.io/badge/chip-ESP32%20%7C%20ESP8266-orange.svg)
+![No Root](https://img.shields.io/badge/root-not%20required-brightgreen.svg)
 
 ```
 termux shell
